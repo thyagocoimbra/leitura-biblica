@@ -6,3 +6,5 @@
 body{font-family:Manrope,system-ui,sans-serif}.logo svg{width:30px;height:30px;vertical-align:middle}nav button svg{display:block;width:24px;height:24px;margin:0 auto 3px}nav button span{line-height:1.4}
 
 .share-progress{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;box-sizing:border-box;margin-top:8px;padding:12px;border-radius:10px;background:var(--green);color:#09271d;font-weight:700;text-decoration:none;font-size:14px}.share-progress:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+.reading-link{font-size:18px;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:3px}.reading-link span{font-size:13px}.reading-link:focus-visible{outline:2px solid var(--green);outline-offset:3px}
