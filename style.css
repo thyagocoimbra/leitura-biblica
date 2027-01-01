@@ -4,3 +4,5 @@
 #profile{width:48px;height:48px;flex:none;border-radius:50%;padding:0;display:grid;place-items:center;overflow:hidden;border:1px solid var(--green);font-size:16px;font-weight:700}#profile img{width:100%;height:100%;object-fit:cover;display:block}#profile[hidden]{display:none}
 
 body{font-family:Manrope,system-ui,sans-serif}.logo svg{width:30px;height:30px;vertical-align:middle}nav button svg{display:block;width:24px;height:24px;margin:0 auto 3px}nav button span{line-height:1.4}
+
+.share-progress{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;box-sizing:border-box;margin-top:8px;padding:12px;border-radius:10px;background:var(--green);color:#09271d;font-weight:700;text-decoration:none;font-size:14px}.share-progress:focus-visible{outline:2px solid currentColor;outline-offset:3px}
